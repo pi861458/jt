@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:03:46.027138+09:00",
+ "updated": "2026-12-01T19:19:46.556941+09:00",
  "events": [
   {
    "time": "2026-11-29T19:15:00+09:00",
@@ -14,6 +14,15 @@
    "time": "2026-11-29T20:15:00+09:00",
    "country": "All",
    "title": "OPEC Meetings",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
+   "gold": false
+  },
+  {
+   "time": "2026-11-29T20:15:00+09:00",
+   "country": "EUR",
+   "title": "Spanish Parliamentary Election",
    "impact": "Medium",
    "forecast": "",
    "previous": "",
@@ -182,7 +191,7 @@
    "gold": false
   },
   {
-   "time": "2026-11-30T18:30:00+09:00",
+   "time": "2026-11-30T18:32:00+09:00",
    "country": "GBP",
    "title": "Net Lending to Individuals m/m",
    "impact": "Low",
@@ -249,7 +258,7 @@
    "country": "JPY",
    "title": "Capital Spending q/y",
    "impact": "Low",
-   "forecast": "4.3%",
+   "forecast": "4.2%",
    "previous": "1.6%",
    "gold": false
   },
@@ -258,7 +267,7 @@
    "country": "GBP",
    "title": "BRC Shop Price Index y/y",
    "impact": "Low",
-   "forecast": "2.4%",
+   "forecast": "2.3%",
    "previous": "2.1%",
    "gold": false
   },
@@ -267,7 +276,7 @@
    "country": "AUD",
    "title": "Building Approvals m/m",
    "impact": "Low",
-   "forecast": "-3.7%",
+   "forecast": "-3.8%",
    "previous": "5.1%",
    "gold": false
   },
@@ -276,7 +285,7 @@
    "country": "AUD",
    "title": "Current Account",
    "impact": "Low",
-   "forecast": "-25.2B",
+   "forecast": "-25.5B",
    "previous": "-27.2B",
    "gold": false
   },
@@ -294,7 +303,7 @@
    "country": "CNY",
    "title": "RatingDog Manufacturing PMI",
    "impact": "Low",
-   "forecast": "51.5",
+   "forecast": "51.4",
    "previous": "52.0",
    "gold": false
   },
@@ -321,7 +330,7 @@
    "country": "CHF",
    "title": "Retail Sales y/y",
    "impact": "Low",
-   "forecast": "1.3%",
+   "forecast": "1.8%",
    "previous": "1.6%",
    "gold": false
   },
@@ -348,7 +357,7 @@
    "country": "CHF",
    "title": "Manufacturing PMI",
    "impact": "Low",
-   "forecast": "56.4",
+   "forecast": "56.2",
    "previous": "56.7",
    "gold": false
   },
@@ -357,7 +366,7 @@
    "country": "EUR",
    "title": "Italian Manufacturing PMI",
    "impact": "Low",
-   "forecast": "49.9",
+   "forecast": "50.0",
    "previous": "49.4",
    "gold": false
   },
@@ -366,7 +375,7 @@
    "country": "EUR",
    "title": "French Final Manufacturing PMI",
    "impact": "Low",
-   "forecast": "48.0",
+   "forecast": "47.9",
    "previous": "47.9",
    "gold": false
   },
@@ -456,7 +465,7 @@
    "country": "USD",
    "title": "ISM製造業景況指数",
    "impact": "Medium",
-   "forecast": "55.2",
+   "forecast": "55.0",
    "previous": "55.5",
    "gold": true
   },
@@ -465,7 +474,7 @@
    "country": "USD",
    "title": "JOLTS求人件数",
    "impact": "Medium",
-   "forecast": "7.49M",
+   "forecast": "7.44M",
    "previous": "7.52M",
    "gold": true
   },
@@ -474,7 +483,7 @@
    "country": "USD",
    "title": "Construction Spending m/m",
    "impact": "Low",
-   "forecast": "0.8%",
+   "forecast": "0.7%",
    "previous": "-1.9%",
    "gold": false
   },
@@ -492,7 +501,7 @@
    "country": "USD",
    "title": "ISM製造業価格指数",
    "impact": "Low",
-   "forecast": "71.1",
+   "forecast": "71.4",
    "previous": "75.2",
    "gold": false
   },
@@ -510,7 +519,7 @@
    "country": "USD",
    "title": "Omdia Total Vehicle Sales",
    "impact": "Low",
-   "forecast": "15.7M",
+   "forecast": "15.8M",
    "previous": "15.5M",
    "gold": false
   },
@@ -546,7 +555,7 @@
    "country": "NZD",
    "title": "Overseas Trade Index q/q",
    "impact": "Low",
-   "forecast": "3.5%",
+   "forecast": "3.1%",
    "previous": "-9.0%",
    "gold": false
   },
@@ -573,7 +582,7 @@
    "country": "JPY",
    "title": "消費者信頼感指数",
    "impact": "Low",
-   "forecast": "34.7",
+   "forecast": "34.6",
    "previous": "35.0",
    "gold": false
   },
@@ -582,7 +591,7 @@
    "country": "CHF",
    "title": "消費者物価指数（前月比）",
    "impact": "High",
-   "forecast": "-0.3%",
+   "forecast": "-0.2%",
    "previous": "0.2%",
    "gold": false
   },
@@ -600,7 +609,7 @@
    "country": "EUR",
    "title": "Spanish Unemployment Change",
    "impact": "Low",
-   "forecast": "-4.8K",
+   "forecast": "14.2K",
    "previous": "43.1K",
    "gold": false
   },
@@ -672,7 +681,7 @@
    "country": "AUD",
    "title": "Goods Trade Balance",
    "impact": "Low",
-   "forecast": "1.52B",
+   "forecast": "1.55B",
    "previous": "2.83B",
    "gold": false
   },
@@ -681,7 +690,7 @@
    "country": "CNY",
    "title": "RatingDog Services PMI",
    "impact": "Low",
-   "forecast": "50.5",
+   "forecast": "50.7",
    "previous": "50.8",
    "gold": false
   },
@@ -699,7 +708,7 @@
    "country": "EUR",
    "title": "Spanish Services PMI",
    "impact": "Low",
-   "forecast": "56.0",
+   "forecast": "56.1",
    "previous": "57.2",
    "gold": false
   },
@@ -708,7 +717,7 @@
    "country": "EUR",
    "title": "Italian Services PMI",
    "impact": "Low",
-   "forecast": "51.6",
+   "forecast": "51.8",
    "previous": "52.0",
    "gold": false
   },
@@ -762,7 +771,7 @@
    "country": "EUR",
    "title": "生産者物価指数（前月比）",
    "impact": "Low",
-   "forecast": "1.4%",
+   "forecast": "1.5%",
    "previous": "2.5%",
    "gold": false
   },
@@ -789,7 +798,7 @@
    "country": "CAD",
    "title": "Labor Productivity q/q",
    "impact": "Low",
-   "forecast": "1.1%",
+   "forecast": "-0.3%",
    "previous": "1.0%",
    "gold": false
   },
@@ -798,7 +807,7 @@
    "country": "USD",
    "title": "新規失業保険申請件数",
    "impact": "Low",
-   "forecast": "188K",
+   "forecast": "190K",
    "previous": "189K",
    "gold": false
   },
@@ -807,7 +816,7 @@
    "country": "USD",
    "title": "Final Services PMI",
    "impact": "Low",
-   "forecast": "54.7",
+   "forecast": "54.8",
    "previous": "54.7",
    "gold": false
   },
@@ -843,7 +852,7 @@
    "country": "EUR",
    "title": "French Industrial Production m/m",
    "impact": "Low",
-   "forecast": "0.3%",
+   "forecast": "0.2%",
    "previous": "-0.5%",
    "gold": false
   },
@@ -852,7 +861,7 @@
    "country": "GBP",
    "title": "Construction PMI",
    "impact": "Low",
-   "forecast": "44.3",
+   "forecast": "44.2",
    "previous": "43.6",
    "gold": false
   },
@@ -870,7 +879,7 @@
    "country": "EUR",
    "title": "小売売上高（前月比）",
    "impact": "Low",
-   "forecast": "0.4%",
+   "forecast": "0.3%",
    "previous": "-0.7%",
    "gold": false
   },
@@ -879,7 +888,7 @@
    "country": "CAD",
    "title": "Employment Change",
    "impact": "High",
-   "forecast": "20.3K",
+   "forecast": "19.2K",
    "previous": "-4.7K",
    "gold": false
   },
@@ -906,7 +915,7 @@
    "country": "USD",
    "title": "非農業部門雇用者数（NFP）",
    "impact": "High",
-   "forecast": "92K",
+   "forecast": "94K",
    "previous": "165K",
    "gold": true
   },
@@ -918,6 +927,15 @@
    "forecast": "4.1%",
    "previous": "4.1%",
    "gold": true
+  },
+  {
+   "time": "2026-12-04T23:30:00+09:00",
+   "country": "EUR",
+   "title": "German Buba President Nagel Speaks",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "gold": false
   },
   {
    "time": "2026-12-05T00:00:00+09:00",
@@ -933,7 +951,7 @@
    "country": "USD",
    "title": "ミシガン大学消費者信頼感指数（速報）",
    "impact": "Medium",
-   "forecast": "53.1",
+   "forecast": "53.4",
    "previous": "51.0",
    "gold": true
   },
@@ -944,15 +962,6 @@
    "impact": "Medium",
    "forecast": "",
    "previous": "4.3%",
-   "gold": false
-  },
-  {
-   "time": "2026-12-05T00:30:00+09:00",
-   "country": "EUR",
-   "title": "German Buba President Nagel Speaks",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
    "gold": false
   }
  ]
