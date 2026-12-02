@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:19:46.556941+09:00",
+ "updated": "2026-12-03T02:11:30.724193+09:00",
  "events": [
   {
    "time": "2026-11-29T19:15:00+09:00",
@@ -443,6 +443,15 @@
    "gold": false
   },
   {
+   "time": "2026-12-01T23:13:00+09:00",
+   "country": "NZD",
+   "title": "GDT Price Index",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "0.0%",
+   "gold": false
+  },
+  {
    "time": "2026-12-01T23:30:00+09:00",
    "country": "CAD",
    "title": "Manufacturing PMI",
@@ -506,7 +515,7 @@
    "gold": false
   },
   {
-   "time": "2026-12-02T00:10:00+09:00",
+   "time": "2026-12-02T00:02:00+09:00",
    "country": "USD",
    "title": "RCM/TIPP Economic Optimism",
    "impact": "Low",
@@ -521,15 +530,6 @@
    "impact": "Low",
    "forecast": "15.8M",
    "previous": "15.5M",
-   "gold": false
-  },
-  {
-   "time": "2026-12-02T00:50:00+09:00",
-   "country": "NZD",
-   "title": "GDT Price Index",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0.0%",
    "gold": false
   },
   {
@@ -663,7 +663,7 @@
    "country": "USD",
    "title": "原油在庫",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "1.0M",
    "previous": "1.1M",
    "gold": false
   },
@@ -807,7 +807,7 @@
    "country": "USD",
    "title": "新規失業保険申請件数",
    "impact": "Low",
-   "forecast": "190K",
+   "forecast": "192K",
    "previous": "189K",
    "gold": false
   },
@@ -816,7 +816,7 @@
    "country": "USD",
    "title": "Final Services PMI",
    "impact": "Low",
-   "forecast": "54.8",
+   "forecast": "54.7",
    "previous": "54.7",
    "gold": false
   },
@@ -843,7 +843,7 @@
    "country": "USD",
    "title": "Natural Gas Storage",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-21B",
    "previous": "-24B",
    "gold": false
   },
@@ -915,7 +915,7 @@
    "country": "USD",
    "title": "非農業部門雇用者数（NFP）",
    "impact": "High",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K",
    "gold": true
   },
