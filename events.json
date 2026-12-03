@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:11:30.724193+09:00",
+ "updated": "2026-12-04T06:17:13.220393+09:00",
  "events": [
   {
    "time": "2026-11-29T19:15:00+09:00",
@@ -776,15 +776,6 @@
    "gold": false
   },
   {
-   "time": "2026-12-03T19:18:00+09:00",
-   "country": "EUR",
-   "title": "French 10-y Bond Auction",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "gold": false
-  },
-  {
    "time": "2026-12-03T19:30:00+09:00",
    "country": "USD",
    "title": "Challenger Job Cuts y/y",
@@ -843,7 +834,7 @@
    "country": "USD",
    "title": "Natural Gas Storage",
    "impact": "Low",
-   "forecast": "-21B",
+   "forecast": "-22B",
    "previous": "-24B",
    "gold": false
   },
