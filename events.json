@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:22:24.234525+09:00",
+ "updated": "2026-12-09T15:19:00.088222+09:00",
  "events": [
   {
    "time": "2026-12-07T09:29:00+09:00",
@@ -308,7 +308,7 @@
    "gold": false
   },
   {
-   "time": "2026-12-08T19:33:00+09:00",
+   "time": "2026-12-08T19:02:00+09:00",
    "country": "GBP",
    "title": "10-y Bond Auction",
    "impact": "Low",
@@ -326,21 +326,21 @@
    "gold": false
   },
   {
-   "time": "2026-12-08T22:15:00+09:00",
-   "country": "USD",
-   "title": "ADP Weekly Employment Change",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "",
-   "gold": false
-  },
-  {
-   "time": "2026-12-08T22:16:00+09:00",
+   "time": "2026-12-08T22:14:00+09:00",
    "country": "USD",
    "title": "ADP Weekly Employment Change",
    "impact": "Low",
    "forecast": "",
    "previous": "21.0K",
+   "gold": false
+  },
+  {
+   "time": "2026-12-08T22:15:00+09:00",
+   "country": "USD",
+   "title": "ADP Weekly Employment Change",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "16.5K",
    "gold": false
   },
   {
@@ -377,6 +377,15 @@
    "impact": "Low",
    "forecast": "-119.3B",
    "previous": "-105.0B",
+   "gold": false
+  },
+  {
+   "time": "2026-12-08T23:30:00+09:00",
+   "country": "USD",
+   "title": "Treasury Sec Bessent Speaks",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": "",
    "gold": false
   },
   {
@@ -546,7 +555,7 @@
    "country": "USD",
    "title": "原油在庫",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "1.5M",
    "previous": "3.3M",
    "gold": false
   },
@@ -744,7 +753,7 @@
    "country": "USD",
    "title": "Natural Gas Storage",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-27B",
    "previous": "-24B",
    "gold": false
   },
