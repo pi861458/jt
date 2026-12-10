@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:19:00.088222+09:00",
+ "updated": "2026-12-10T19:06:17.930723+09:00",
  "events": [
   {
    "time": "2026-12-07T09:29:00+09:00",
@@ -528,7 +528,7 @@
    "country": "USD",
    "title": "中古住宅販売件数",
    "impact": "Low",
-   "forecast": "3.65B",
+   "forecast": "3.65M",
    "previous": "3.75M",
    "gold": false
   },
@@ -674,24 +674,6 @@
    "impact": "High",
    "forecast": "",
    "previous": "",
-   "gold": false
-  },
-  {
-   "time": "2026-12-10T18:03:00+09:00",
-   "country": "CNY",
-   "title": "M2 Money Supply y/y",
-   "impact": "Low",
-   "forecast": "7.1%",
-   "previous": "7.1%",
-   "gold": false
-  },
-  {
-   "time": "2026-12-10T18:03:00+09:00",
-   "country": "CNY",
-   "title": "New Loans",
-   "impact": "Low",
-   "forecast": "220B",
-   "previous": "-100B",
    "gold": false
   },
   {
@@ -863,6 +845,24 @@
    "impact": "Low",
    "forecast": "-0.2%",
    "previous": "1.2%",
+   "gold": false
+  },
+  {
+   "time": "2026-12-11T18:03:00+09:00",
+   "country": "CNY",
+   "title": "M2 Money Supply y/y",
+   "impact": "Low",
+   "forecast": "7.1%",
+   "previous": "7.1%",
+   "gold": false
+  },
+  {
+   "time": "2026-12-11T18:03:00+09:00",
+   "country": "CNY",
+   "title": "New Loans",
+   "impact": "Low",
+   "forecast": "220B",
+   "previous": "-100B",
    "gold": false
   },
   {
