@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:06:17.930723+09:00",
+ "updated": "2026-12-11T20:19:53.987552+09:00",
  "events": [
   {
    "time": "2026-12-07T09:29:00+09:00",
@@ -749,7 +749,7 @@
    "gold": false
   },
   {
-   "time": "2026-12-11T04:00:00+09:00",
+   "time": "2026-12-11T03:58:00+09:00",
    "country": "USD",
    "title": "Federal Budget Balance",
    "impact": "Low",
@@ -759,20 +759,20 @@
   },
   {
    "time": "2026-12-11T06:30:00+09:00",
-   "country": "NZD",
-   "title": "BusinessNZ Manufacturing Index",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "54.9",
-   "gold": false
-  },
-  {
-   "time": "2026-12-11T09:03:00+09:00",
    "country": "AUD",
    "title": "Mid-Year Economic and Fiscal Outlook",
    "impact": "Low",
    "forecast": "",
    "previous": "",
+   "gold": false
+  },
+  {
+   "time": "2026-12-11T06:30:00+09:00",
+   "country": "NZD",
+   "title": "BusinessNZ Manufacturing Index",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "54.9",
    "gold": false
   },
   {
@@ -845,24 +845,6 @@
    "impact": "Low",
    "forecast": "-0.2%",
    "previous": "1.2%",
-   "gold": false
-  },
-  {
-   "time": "2026-12-11T18:03:00+09:00",
-   "country": "CNY",
-   "title": "M2 Money Supply y/y",
-   "impact": "Low",
-   "forecast": "7.1%",
-   "previous": "7.1%",
-   "gold": false
-  },
-  {
-   "time": "2026-12-11T18:03:00+09:00",
-   "country": "CNY",
-   "title": "New Loans",
-   "impact": "Low",
-   "forecast": "220B",
-   "previous": "-100B",
    "gold": false
   },
   {
