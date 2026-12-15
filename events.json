@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:48:02.739614+09:00",
+ "updated": "2026-12-16T00:53:30.921649+09:00",
  "events": [
   {
    "time": "2026-12-14T06:30:00+09:00",
@@ -103,15 +103,6 @@
   {
    "time": "2026-12-14T22:30:00+09:00",
    "country": "CAD",
-   "title": "Common CPI y/y",
-   "impact": "Medium",
-   "forecast": "2.6%",
-   "previous": "2.5%",
-   "gold": false
-  },
-  {
-   "time": "2026-12-14T22:30:00+09:00",
-   "country": "CAD",
    "title": "コアCPI（前月比）",
    "impact": "Low",
    "forecast": "",
@@ -186,7 +177,7 @@
    "country": "CNY",
    "title": "Fixed Asset Investment ytd/y",
    "impact": "Low",
-   "forecast": "-8.3%",
+   "forecast": "-8.4%",
    "previous": "-8.1%",
    "gold": false
   },
@@ -195,7 +186,7 @@
    "country": "CNY",
    "title": "Industrial Production y/y",
    "impact": "Low",
-   "forecast": "4.9%",
+   "forecast": "5.0%",
    "previous": "4.8%",
    "gold": false
   },
@@ -276,7 +267,7 @@
    "country": "CHF",
    "title": "生産者物価指数（前月比）",
    "impact": "Low",
-   "forecast": "0.8%",
+   "forecast": "0.4%",
    "previous": "0.9%",
    "gold": false
   },
@@ -285,7 +276,7 @@
    "country": "EUR",
    "title": "Industrial Production m/m",
    "impact": "Low",
-   "forecast": "-0.3%",
+   "forecast": "-0.1%",
    "previous": "0.2%",
    "gold": false
   },
@@ -294,7 +285,7 @@
    "country": "EUR",
    "title": "German ZEW Economic Sentiment",
    "impact": "Low",
-   "forecast": "31.2",
+   "forecast": "31.5",
    "previous": "35.6",
    "gold": false
   },
@@ -303,7 +294,7 @@
    "country": "EUR",
    "title": "ZEW Economic Sentiment",
    "impact": "Low",
-   "forecast": "23.5",
+   "forecast": "23.3",
    "previous": "26.5",
    "gold": false
   },
@@ -321,7 +312,7 @@
    "country": "CAD",
    "title": "住宅着工件数",
    "impact": "Low",
-   "forecast": "245K",
+   "forecast": "248K",
    "previous": "245K",
    "gold": false
   },
@@ -339,7 +330,7 @@
    "country": "CAD",
    "title": "Wholesale Sales m/m",
    "impact": "Low",
-   "forecast": "-1.8%",
+   "forecast": "-1.7%",
    "previous": "0.7%",
    "gold": false
   },
@@ -357,7 +348,7 @@
    "country": "USD",
    "title": "生産者物価指数（前月比）",
    "impact": "High",
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "previous": "0.3%",
    "gold": true
   },
@@ -366,8 +357,17 @@
    "country": "USD",
    "title": "NY連銀製造業景況指数",
    "impact": "Low",
-   "forecast": "10.3",
+   "forecast": "10.4",
    "previous": "7.8",
+   "gold": false
+  },
+  {
+   "time": "2026-12-15T23:13:00+09:00",
+   "country": "NZD",
+   "title": "GDT Price Index",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-3.6%",
    "gold": false
   },
   {
@@ -377,15 +377,6 @@
    "impact": "Low",
    "forecast": "",
    "previous": "",
-   "gold": false
-  },
-  {
-   "time": "2026-12-16T00:50:00+09:00",
-   "country": "NZD",
-   "title": "GDT Price Index",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-3.6%",
    "gold": false
   },
   {
@@ -429,7 +420,7 @@
    "country": "USD",
    "title": "TIC Long-Term Purchases",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "164.2B",
    "previous": "155.3B",
    "gold": false
   },
@@ -447,7 +438,7 @@
    "country": "NZD",
    "title": "Current Account",
    "impact": "Low",
-   "forecast": "-9.30B",
+   "forecast": "-9.14B",
    "previous": "-1.67B",
    "gold": false
   },
@@ -492,7 +483,7 @@
    "country": "JPY",
    "title": "貿易収支",
    "impact": "Low",
-   "forecast": "-0.81T",
+   "forecast": "-0.78T",
    "previous": "-0.77T",
    "gold": false
   },
@@ -564,7 +555,7 @@
    "country": "EUR",
    "title": "French Flash Manufacturing PMI",
    "impact": "Medium",
-   "forecast": "48.0",
+   "forecast": "47.9",
    "previous": "47.9",
    "gold": false
   },
@@ -591,7 +582,7 @@
    "country": "EUR",
    "title": "German Flash Services PMI",
    "impact": "Medium",
-   "forecast": "54.7",
+   "forecast": "54.6",
    "previous": "54.0",
    "gold": false
   },
@@ -645,7 +636,7 @@
    "country": "EUR",
    "title": "Italian Trade Balance",
    "impact": "Low",
-   "forecast": "3.22B",
+   "forecast": "2.87B",
    "previous": "2.08B",
    "gold": false
   },
@@ -699,7 +690,7 @@
    "country": "USD",
    "title": "Capacity Utilization Rate",
    "impact": "Low",
-   "forecast": "76.8%",
+   "forecast": "76.7%",
    "previous": "76.4%",
    "gold": false
   },
@@ -735,7 +726,7 @@
    "country": "USD",
    "title": "Business Inventories m/m",
    "impact": "Low",
-   "forecast": "0.6%",
+   "forecast": "0.7%",
    "previous": "0.5%",
    "gold": false
   },
@@ -744,7 +735,7 @@
    "country": "USD",
    "title": "NAHB Housing Market Index",
    "impact": "Low",
-   "forecast": "25",
+   "forecast": "26",
    "previous": "25",
    "gold": false
   },
@@ -753,7 +744,7 @@
    "country": "USD",
    "title": "原油在庫",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "2.1M",
    "previous": "2.4M",
    "gold": false
   },
@@ -780,7 +771,7 @@
    "country": "AUD",
    "title": "Employment Change",
    "impact": "High",
-   "forecast": "20.5K",
+   "forecast": "23.0K",
    "previous": "-43.5K",
    "gold": false
   },
@@ -852,7 +843,7 @@
    "country": "GBP",
    "title": "MPC Official Bank Rate Votes",
    "impact": "High",
-   "forecast": "6-0-3",
+   "forecast": "5-0-4",
    "previous": "9-0-0",
    "gold": false
   },
@@ -888,7 +879,7 @@
    "country": "CAD",
    "title": "Foreign Securities Purchases",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "15.48B",
    "previous": "19.46B",
    "gold": false
   },
@@ -897,7 +888,7 @@
    "country": "CAD",
    "title": "IPPI m/m",
    "impact": "Low",
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "previous": "0.3%",
    "gold": false
   },
@@ -915,7 +906,7 @@
    "country": "CAD",
    "title": "RMPI m/m",
    "impact": "Low",
-   "forecast": "-2.2%",
+   "forecast": "-2.3%",
    "previous": "-1.0%",
    "gold": false
   },
@@ -924,7 +915,7 @@
    "country": "USD",
    "title": "フィラデルフィア連銀製造業景況指数",
    "impact": "Medium",
-   "forecast": "11.8",
+   "forecast": "12.3",
    "previous": "6.3",
    "gold": false
   },
@@ -978,7 +969,7 @@
    "country": "USD",
    "title": "Pending Home Sales m/m",
    "impact": "Low",
-   "forecast": "1.0%",
+   "forecast": "-0.1%",
    "previous": "-4.7%",
    "gold": false
   },
@@ -1095,7 +1086,7 @@
    "country": "GBP",
    "title": "小売売上高（前月比）",
    "impact": "Medium",
-   "forecast": "-0.2%",
+   "forecast": "-0.3%",
    "previous": "0.7%",
    "gold": false
   },
@@ -1140,7 +1131,7 @@
    "country": "CAD",
    "title": "小売売上高（前月比）",
    "impact": "Low",
-   "forecast": "-1.2%",
+   "forecast": "-1.4%",
    "previous": "0.8%",
    "gold": false
   },
@@ -1149,7 +1140,7 @@
    "country": "USD",
    "title": "Current Account",
    "impact": "Low",
-   "forecast": "-324B",
+   "forecast": "-327B",
    "previous": "-246B",
    "gold": false
   },
