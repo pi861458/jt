@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:53:30.921649+09:00",
+ "updated": "2026-12-16T18:40:44.872842+09:00",
  "events": [
   {
    "time": "2026-12-14T06:30:00+09:00",
@@ -461,15 +461,6 @@
    "gold": false
   },
   {
-   "time": "2026-12-16T08:30:00+09:00",
-   "country": "AUD",
-   "title": "MI Leading Index m/m",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "0.0%",
-   "gold": false
-  },
-  {
    "time": "2026-12-16T08:50:00+09:00",
    "country": "JPY",
    "title": "Core Machinery Orders m/m",
@@ -485,6 +476,15 @@
    "impact": "Low",
    "forecast": "-0.78T",
    "previous": "-0.77T",
+   "gold": false
+  },
+  {
+   "time": "2026-12-16T09:02:00+09:00",
+   "country": "AUD",
+   "title": "MI Leading Index m/m",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "0.0%",
    "gold": false
   },
   {
@@ -717,7 +717,7 @@
    "country": "USD",
    "title": "Flash Services PMI",
    "impact": "Low",
-   "forecast": "54.4",
+   "forecast": "54.5",
    "previous": "54.7",
    "gold": false
   },
@@ -735,7 +735,7 @@
    "country": "USD",
    "title": "NAHB Housing Market Index",
    "impact": "Low",
-   "forecast": "26",
+   "forecast": "25",
    "previous": "25",
    "gold": false
   },
@@ -857,6 +857,15 @@
    "gold": false
   },
   {
+   "time": "2026-12-17T21:00:00+09:00",
+   "country": "GBP",
+   "title": "BOE Inflation Letter",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "",
+   "gold": false
+  },
+  {
    "time": "2026-12-17T22:15:00+09:00",
    "country": "EUR",
    "title": "Main Refinancing Rate",
@@ -897,7 +906,7 @@
    "country": "CAD",
    "title": "NHPI m/m",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-0.1%",
    "previous": "-0.2%",
    "gold": false
   },
@@ -969,7 +978,7 @@
    "country": "USD",
    "title": "Pending Home Sales m/m",
    "impact": "Low",
-   "forecast": "-0.1%",
+   "forecast": "0.2%",
    "previous": "-4.7%",
    "gold": false
   },
@@ -978,7 +987,7 @@
    "country": "USD",
    "title": "Natural Gas Storage",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-43B",
    "previous": "-23B",
    "gold": false
   },
@@ -1140,7 +1149,7 @@
    "country": "USD",
    "title": "Current Account",
    "impact": "Low",
-   "forecast": "-327B",
+   "forecast": "-328B",
    "previous": "-246B",
    "gold": false
   },
