@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:40:44.872842+09:00",
+ "updated": "2026-12-17T10:59:59.258604+09:00",
  "events": [
   {
    "time": "2026-12-14T06:30:00+09:00",
@@ -771,7 +771,7 @@
    "country": "AUD",
    "title": "Employment Change",
    "impact": "High",
-   "forecast": "23.0K",
+   "forecast": "21.5K",
    "previous": "-43.5K",
    "gold": false
   },
@@ -798,7 +798,7 @@
    "country": "EUR",
    "title": "独Ifo企業景況感指数",
    "impact": "Low",
-   "forecast": "90.7",
+   "forecast": "90.9",
    "previous": "90.6",
    "gold": false
   },
