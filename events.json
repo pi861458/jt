@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:59:59.258604+09:00",
+ "updated": "2026-12-18T10:09:30.400924+09:00",
  "events": [
   {
    "time": "2026-12-14T06:30:00+09:00",
@@ -899,15 +899,6 @@
    "impact": "Low",
    "forecast": "-0.1%",
    "previous": "0.3%",
-   "gold": false
-  },
-  {
-   "time": "2026-12-17T22:30:00+09:00",
-   "country": "CAD",
-   "title": "NHPI m/m",
-   "impact": "Low",
-   "forecast": "-0.1%",
-   "previous": "-0.2%",
    "gold": false
   },
   {
