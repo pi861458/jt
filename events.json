@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:55:33.799775+09:00",
+ "updated": "2026-12-24T11:09:36.384999+09:00",
  "events": [
   {
    "time": "2026-12-21T09:30:00+09:00",
@@ -191,15 +191,6 @@
    "gold": false
   },
   {
-   "time": "2026-12-23T16:02:00+09:00",
-   "country": "CNY",
-   "title": "Foreign Direct Investment ytd/y",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%",
-   "gold": false
-  },
-  {
    "time": "2026-12-23T18:00:00+09:00",
    "country": "CHF",
    "title": "UBS Economic Expectations",
@@ -281,6 +272,15 @@
    "gold": false
   },
   {
+   "time": "2026-12-23T22:30:00+09:00",
+   "country": "USD",
+   "title": "新規失業保険申請件数",
+   "impact": "Low",
+   "forecast": "190K",
+   "previous": "181K",
+   "gold": false
+  },
+  {
    "time": "2026-12-24T00:00:00+09:00",
    "country": "USD",
    "title": "新築住宅販売件数",
@@ -336,20 +336,20 @@
   },
   {
    "time": "2026-12-24T16:02:00+09:00",
+   "country": "CNY",
+   "title": "Foreign Direct Investment ytd/y",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%",
+   "gold": false
+  },
+  {
+   "time": "2026-12-24T16:02:00+09:00",
    "country": "EUR",
    "title": "German Bank Holiday",
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
-   "gold": false
-  },
-  {
-   "time": "2026-12-24T22:30:00+09:00",
-   "country": "USD",
-   "title": "新規失業保険申請件数",
-   "impact": "Low",
-   "forecast": "190K",
-   "previous": "181K",
    "gold": false
   },
   {
