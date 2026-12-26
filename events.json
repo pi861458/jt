@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:03:41.473196+09:00",
+ "updated": "2026-12-26T10:58:34.313887+09:00",
  "events": [
   {
    "time": "2026-12-21T09:30:00+09:00",
@@ -408,15 +408,6 @@
   },
   {
    "time": "2026-12-25T16:02:00+09:00",
-   "country": "CNY",
-   "title": "Foreign Direct Investment ytd/y",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%",
-   "gold": false
-  },
-  {
-   "time": "2026-12-25T16:02:00+09:00",
    "country": "EUR",
    "title": "German Bank Holiday",
    "impact": "Holiday",
@@ -440,6 +431,15 @@
    "impact": "Holiday",
    "forecast": "",
    "previous": "",
+   "gold": false
+  },
+  {
+   "time": "2026-12-25T18:00:00+09:00",
+   "country": "CNY",
+   "title": "Foreign Direct Investment ytd/y",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%",
    "gold": false
   },
   {
