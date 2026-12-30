@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:05:46.947830+09:00",
+ "updated": "2026-12-30T11:22:01.160506+09:00",
  "events": [
   {
    "time": "2026-12-28T05:00:00+09:00",
@@ -177,7 +177,7 @@
    "country": "USD",
    "title": "原油在庫",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "0.5M",
    "previous": "0.8M",
    "gold": false
   },
@@ -240,7 +240,7 @@
    "country": "USD",
    "title": "Natural Gas Storage",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-92B",
    "previous": "-101B",
    "gold": false
   },
